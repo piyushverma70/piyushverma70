@@ -1,11 +1,12 @@
 ### Hi, I'm Piyush Verma 👋
 
-Web Developer building fast, modern websites & learning **Cybersecurity** (Red Team track).  
-Pursuing **BCA @ IGNOU**.
+Founder / CEO / Owner at **VybronX** — building interactive brand experiences through AI ad videos and playable mini-games.  
+Pursuing **BCA @ IGNOU** and learning **Cybersecurity** (Red Team track).
 
-- 🌐 **Web Work:** Clean, responsive websites for brands, creators & small businesses
+- 🏢 **VybronX:** Interactive brand experiences that help brands turn attention into customers — [vybronx.online](https://vybronx.online)
 - 🔐 **Cybersecurity:** Building fundamentals across networking, Linux, web security & hands-on labs
-- 📸 **Instagram:** [@piyushverma.dev](https://instagram.com/piyushverma.dev)
+- 📸 **Instagram:** [@justpiyushverma](https://instagram.com/justpiyushverma)
+- ✉️ **Business:** contact@vybronx.online
 
 ## Current Project: VYRON
 
