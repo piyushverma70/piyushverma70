@@ -1,6 +1,7 @@
 ### Hi, I'm Piyush Verma 👋
 
-Founder / CEO / Owner at **VybronX** — building interactive brand experiences through AI ad videos and playable mini-games.  
+Founder at **VybronX** — building interactive brand experiences through AI ad videos and playable mini-games.  
+Creator of **VEYXON**, a programming language of my own.  
 Pursuing **BCA @ IGNOU** and learning **Cybersecurity** (Red Team track).
 
 - 🏢 **VybronX:** Interactive brand experiences that help brands turn attention into customers — [vybronx.online](https://vybronx.online)
@@ -8,15 +9,16 @@ Pursuing **BCA @ IGNOU** and learning **Cybersecurity** (Red Team track).
 - 📸 **Instagram:** [@justpiyushverma](https://instagram.com/justpiyushverma)
 - ✉️ **Business:** contact@vybronx.online
 
-## Current Project: VYRON
+## Current Project: VEYXON
 
-I am building **[VYRON](https://github.com/piyushverma70/VYRON_Language)**, an experimental general-purpose programming language and Rust-based compiler/toolchain.
+I am building **[VEYXON](https://github.com/piyushverma70/VEYXON_Language)**, an AI-focused general-purpose programming language with a Rust-based compiler/toolchain — now at **1.0.0-rc.1**.
 
+- English-like syntax, immutable by default, static typing with type inference
 - Interpreter, typed intermediate representation, and register-based bytecode VM
-- LLVM native backend, browser WebAssembly, and WASI 0.2 prototype targets
-- Language Server Protocol and package-manager foundations
-- Current focus: runtime, FFI, memory, and network security stabilization (Milestone 9.2)
+- LLVM native backend, browser WebAssembly, WASI 0.2, and Android ARM64 targets
+- Manifest-level network sandbox (default-deny), LSP, and package-manager foundations
+- Installers for Windows (EXE/MSI) and Linux (DEB/TAR.GZ), VS Code extension, SBOM & checksums
 
-VYRON is still an early prototype, and its repository is public. M9.2 runtime, FFI, memory, and network security hardening is complete; compiler/backend correctness hardening (M9.3) is next. Public visibility does not mean production readiness. External code contributions are not being solicited yet.
+VEYXON is an early prototype moving toward 1.0, and its repository is public. Public visibility does not mean production readiness yet.
 
 I focus on incremental implementation, reproducible tests, clear technical documentation, and honest reporting of limitations.
