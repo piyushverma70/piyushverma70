@@ -11,7 +11,7 @@ Pursuing **BCA @ IGNOU** and learning **Cybersecurity** (Red Team track).
 
 ## Current Project: VEYXON
 
-I am building **[VEYXON](https://github.com/piyushverma70/VEYXON_Language)**, an AI-focused general-purpose programming language with a Rust-based compiler/toolchain — now at **1.0.0-rc.1**.
+I am building **[VEYXON](https://github.com/piyushverma70/VEYXON_Language)**, an AI-focused general-purpose programming language with a Rust-based compiler/toolchain — now at **1.0.0-rc.2**.
 
 - English-like syntax, immutable by default, static typing with type inference
 - Interpreter, typed intermediate representation, and register-based bytecode VM
